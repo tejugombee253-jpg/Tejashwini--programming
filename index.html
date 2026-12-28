@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online Registration</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+<h1>Online Registration Form</h1>
+<div class="meter"><div id="bar"></div></div>
+<form id="form" novalidate>
+<label>Full name <input name="name"></label>
+<label>USN <input name="usn" maxlength="10"></label>
+<label>Email <input name="email" type="email"></label>
+<label>Mobile <input name="mobile" maxlength="10"></label>
+<label>Branch
+<select name="branch">
+<option value="">Select</option><option>CSE</option><option>ISE</option><option>ECE</option>
+</select>
+</label>
+<fieldset>
+<legend>Gender</legend>
+<label><input type="radio" name="gender" value="Female"> Female</label>
+<label><input type="radio" name="gender" value="Male"> Male</label>
+<label><input type="radio" name="gender" value="Other"> Other</label>
+</fieldset>
+<ul id="errors"></ul>
+<button type="submit">Submit</button>
+<button type="reset">Clear</button>
+</form>
+<section id="result" hidden>
+<h2>Registration successful</h2>
+<table id="details"></table>
+</section>
+</main>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
